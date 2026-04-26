@@ -1,0 +1,33 @@
+We are looking for an HTML/CSS Developer Intern who is focused on crafting clean, responsive layouts and maintaining high UI consistency. This role provides hands-on exposure to frontend structuring and styling in real-world projects.
+
+
+Key Responsibilities:
+
+
+* Build and style web pages using semantic HTML and modern CSS
+* Create responsive layouts using Flexbox and CSS Grid
+* Translate design mockups into pixel-accurate interfaces
+* Refactor existing stylesheets for consistency and maintainability
+* Conduct cross-browser and cross-device testing
+* Optimize CSS for performance and reduce redundancy
+* Maintain style guides and reusable UI components
+
+
+Required Qualifications:
+
+
+* Currently pursuing or recently completed a degree in Computer Science, IT, or a related field
+* Strong understanding of HTML5 and CSS3
+* Knowledge of responsive design techniques (Flexbox, Grid)
+* Basic understanding of JavaScript is a plus
+* Attention to detail and visual accuracy
+* Good problem-solving and communication skills
+* Ability to work independently in a remote setup
+
+
+Preferred Skills:
+
+
+* Familiarity with CSS frameworks like Bootstrap or Tailwind
+* Experience with frontend assignments or portfolio projects
+* Basic understanding of UI/UX principles

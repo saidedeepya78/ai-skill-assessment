@@ -1,0 +1,79 @@
+
+CHILLARIGE SAI DEDEEPYA
+INFORMATION TECHNOLOGY STUDENT
+Hyderabad, Telangana, India | 9618931315 | saidedeepya5@gmail.com | LinkedIn – Chillarige Sai Dedeepya
+
+
+SUMMARY
+Information Technology professional with strong expertise in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision. Skilled in developing CNN and YOLO-based models, implementing data-driven solutions, building ML pipelines, and integrating AI systems using Python, FastAPI, and cloud platforms. Demonstrated ability to design scalable IT solutions, analyse complex datasets, and deliver optimised AI applications.
+
+EDUCATION
+Stanley College of Engineering and Technology for Women, Hyderabad                                           
+2022 – 2026
+Bachelor of Engineering (B.E.) in Information Technology
+CGPA: 9.2
+
+Sri Chaitanya Junior Kalasala, Hyderabad
+2020 – 2022
+Intermediate Education (Class 12)
+Percentage: 97%
+
+Sri Chaitanya High School
+2019 – 2020
+High School (Class 10)
+GPA: 10.0
+
+TECHNICAL SKILLS
+•	Programming: Python, Java, C, SQL
+•	Machine Learning: CNN, YOLO, XGBoost, Shap, Lime
+•	Deep Learning & CV: Tensorflow, Keras, OpenCV
+•	Tools & Cloud: Git, MLflow, GCP, 
+•	Web & Database: FastAPI, Flask, HTML, CSS, JavaScript, MySQL
+
+SOFT SKILLS
+Teamwork, Time Management, Aptitude, Effective Communication, Problem Solving
+
+
+
+WORK EXPERIENCE
+AI/ML Intern — Defence Research and Development Organisation (DRDO)
+Hyderabad, Telangana | April 2025 – June 2025
+•	Engineered an AI-driven chatbot system using FastAPI and Python to automate regression analysis on large technical datasets, improving analytical efficiency by 80%.
+•	Developed high-accuracy ML models using XGBoost and Lasso Regression, achieving strong predictive performance on aerospace-related datasets.
+•	Automated complex engineering workflows using Python, significantly reducing manual computational effort and improving consistency in results.
+•	Designed scalable ML pipelines integrating preprocessing, model training, and inference, enabling real-time insights for technical decision-making.
+•	Collaborated with senior DRDO scientists, demonstrating strong problem-solving, research skills, and the ability to build production-oriented AI solutions.
+
+PROJECTS
+1. YOLO-Based Object Detection System
+Jan 2024 – Mar 2024 | Computer Vision, Deep Learning
+•	Developed and optimised a YOLO-based object detection pipeline for images and real-time video.
+•	Improved inference latency by 20% while maintaining high detection accuracy.
+•	Integrated OpenCV for preprocessing and visualisation, enabling use cases such as number-plate detection and traffic violation monitoring.
+2. Sentiment Analysis using CNN
+Oct 2023 – Dec 2023 | NLP, Deep Learning
+•	Designed a CNN architecture to classify text reviews as positive or negative.
+•	Achieved 91% accuracy using NLP preprocessing, embeddings, and hyperparameter tuning.
+3. Smart Customer Churn Prediction (Machine Learning)
+Apr 2025 – Jun 2025 | Data Science | IT Analytics
+•	Built an end-to-end churn prediction system using synthetic e-commerce data.
+•	Used XGBoost, Scikit-learn, and SHAP/LIME for explainable predictions.
+•	Improved churn prediction accuracy by 15% and generated insights for customer retention strategies.
+
+
+4. AI Chatbot for Regression Analysis (FastAPI)
+Apr 2025 – Jun 2025 | Backend + AI | IT Automation
+•	Developed a FastAPI-based chatbot to automate regression analysis on datasets with 50k+ rows.
+•	Achieved an R² = 0.95 using XGBoost and Lasso Regression.
+•	Automated AutoCAD + FreeCAD scripting workflows, reducing design iteration time by 60%.
+•	Integrated RESTful APIs for real-time results and visualisations.
+
+ACHIEVEMENTS & CERTIFICATIONS
+1. Python Spoken Tutorial – 2023
+2. IBM Skills Build Artificial Intelligence Fundamentals – 2025
+3. Full Stack Development (Brainovision) – 2024
+5. Natural Language Processing on Google Cloud – 2025
+6. Introduction to Automotive Embedded Systems – 2025
+
+
+
