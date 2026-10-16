@@ -5,7 +5,7 @@ assesses real proficiency on each required skill, identifies gaps, and generates
 a personalised learning plan with curated resources and time estimates.
 
 ## 📹 Demo Video
-[Watch the demo](https://drive.google.com/file/d/1Lpn8Sxlng7-GF57EX9TcLD0lExjutld8/view?usp=sharing)
+[Watch the demo](https://drive.google.com/file/d/1F8FSdA_561CrbgwYmGBwcXMUpzI4_avM/view?usp=sharing)
 
 ## ✨ Features
 - 📄 PDF Resume Upload or paste text
